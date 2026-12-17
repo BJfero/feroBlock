@@ -892,3 +892,7 @@
 0.0.0.0 tracker.t-rb.org
 0.0.0.0 caffedelduomocatania.com
 0.0.0.0 aspserv.top
+0.0.0.0 joka.com.mk
+0.0.0.0 pcapp.store
+0.0.0.0 otech.com.bd
+0.0.0.0 xihopower.com
