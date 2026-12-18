@@ -896,3 +896,4 @@
 0.0.0.0 pcapp.store
 0.0.0.0 otech.com.bd
 0.0.0.0 xihopower.com
+0.0.0.0 stg.farm.vividcoast.me
