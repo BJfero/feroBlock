@@ -900,3 +900,5 @@
 0.0.0.0 fleskoran.xyz
 0.0.0.0 etumaw.com
 0.0.0.0 nextfemale.com
+0.0.0.0 kanal8.mk
+0.0.0.0 xiawyr.com
