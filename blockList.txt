@@ -902,3 +902,5 @@
 0.0.0.0 nextfemale.com
 0.0.0.0 kanal8.mk
 0.0.0.0 xiawyr.com
+0.0.0.0 solarvision.mk
+0.0.0.0 player.cinezo.live
